@@ -1,0 +1,256 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  padding: 16px;
+  gap: 12px;
+  box-sizing: border-box;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-shrink: 0;
+}
+
+.title {
+  font-size: 15px;
+  font-weight: 700;
+  color: #2C1810;
+}
+
+.counter {
+  font-size: 12px;
+  color: #8A7060;
+}
+
+.statusRow {
+  display: flex;
+  gap: 12px;
+  font-size: 12px;
+  flex-shrink: 0;
+}
+
+.statusItem {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.dotPending { background: #C8A428; }
+.dotApproved { background: #5A8A5A; }
+.dotRejected { background: #A02020; }
+
+.diffCard {
+  display: flex;
+  gap: 8px;
+  flex: 1;
+  overflow: hidden;
+  min-height: 0;
+}
+
+.diffPanel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.diffLabel {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 4px;
+  flex-shrink: 0;
+}
+
+.diffLabelBefore { color: #A02020; }
+.diffLabelAfter { color: #5A8A5A; }
+
+.diffTextarea {
+  flex: 1;
+  resize: none;
+  padding: 8px;
+  font-family: 'Geist Mono', monospace;
+  font-size: 11px;
+  line-height: 1.5;
+  border: 1px solid #E8D8C8;
+  border-radius: 6px;
+  width: 100%;
+  box-sizing: border-box;
+  overflow-y: auto;
+}
+
+.diffBefore {
+  background: #FFF0F0;
+  color: #2C1810;
+}
+
+.diffAfter {
+  background: #F0FFF0;
+  color: #2C1810;
+}
+
+.targetNode {
+  font-size: 12px;
+  color: #5A4030;
+  flex-shrink: 0;
+}
+
+.targetNode strong {
+  color: #2C1810;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.btn {
+  padding: 7px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  border: 1px solid #E8D8C8;
+  transition: background 0.15s;
+}
+
+.btnAccept {
+  background: #EDF7ED;
+  color: #1A5C1A;
+  border-color: #5A8A5A;
+}
+
+.btnAccept:hover { background: #D4EDD4; }
+
+.btnVariant {
+  background: #FFF3CD;
+  color: #7A5800;
+  border-color: #C8A428;
+}
+
+.btnVariant:hover { background: #FFE89A; }
+
+.btnReject {
+  background: #FDEAEA;
+  color: #6A0000;
+  border-color: #A02020;
+}
+
+.btnReject:hover { background: #F5C8C8; }
+
+.btnAsk {
+  background: #FAF7F2;
+  color: #2C1810;
+  border-color: #E8D8C8;
+}
+
+.btnAsk:hover { background: #F0E4D8; }
+
+.customInput {
+  display: flex;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.customTextarea {
+  flex: 1;
+  resize: none;
+  padding: 6px 8px;
+  font-size: 12px;
+  border: 1px solid #E8D8C8;
+  border-radius: 6px;
+  background: #FAF7F2;
+  color: #2C1810;
+  height: 36px;
+  font-family: inherit;
+}
+
+.customTextarea:focus {
+  outline: none;
+  border-color: #C8A428;
+}
+
+.customSendBtn {
+  padding: 6px 12px;
+  border: 1px solid #E8D8C8;
+  border-radius: 6px;
+  background: #2C1810;
+  color: #FAF7F2;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.customSendBtn:hover { opacity: 0.85; }
+
+.downstream {
+  flex-shrink: 0;
+}
+
+.downstreamTitle {
+  font-size: 11px;
+  font-weight: 600;
+  color: #8A7060;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  margin-bottom: 4px;
+}
+
+.downstreamList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.downstreamChip {
+  padding: 2px 8px;
+  background: #FFF3CD;
+  border: 1px solid #C8A428;
+  border-radius: 12px;
+  font-size: 11px;
+  color: #7A5800;
+}
+
+.validateRow {
+  flex-shrink: 0;
+}
+
+.validateBtn {
+  width: 100%;
+  padding: 8px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid #5A8A5A;
+  background: #EDF7ED;
+  color: #1A5C1A;
+  transition: background 0.15s;
+}
+
+.validateBtn:hover:not(:disabled) { background: #D4EDD4; }
+
+.validateBtn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.emptyProposal {
+  font-size: 13px;
+  color: #8A7060;
+  font-style: italic;
+  text-align: center;
+  padding: 24px;
+}

@@ -1,0 +1,62 @@
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+  height: 52px;
+  background: #FFFFFF;
+  border-bottom: 1px solid #E8D8C8;
+  flex-shrink: 0;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 700;
+  color: #2C1810;
+  letter-spacing: -0.5px;
+  user-select: none;
+}
+
+.center {
+  display: flex;
+  align-items: center;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.button {
+  padding: 6px 14px;
+  border: 1px solid #E8D8C8;
+  border-radius: 6px;
+  background: #FAF7F2;
+  color: #2C1810;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.button:hover {
+  background: #F0E4D8;
+}
+
+.iconButton {
+  padding: 6px 10px;
+  border: 1px solid #E8D8C8;
+  border-radius: 6px;
+  background: #FAF7F2;
+  color: #2C1810;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.15s;
+  line-height: 1;
+}
+
+.iconButton:hover {
+  background: #F0E4D8;
+}

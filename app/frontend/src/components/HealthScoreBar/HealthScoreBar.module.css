@@ -1,0 +1,28 @@
+.container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.label {
+  color: #2C1810;
+}
+
+.score {
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.green {
+  color: #5A8A5A;
+}
+
+.yellow {
+  color: #C8A428;
+}
+
+.red {
+  color: #A02020;
+}

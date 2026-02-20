@@ -1,0 +1,48 @@
+.tray {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 360px;
+  height: 100%;
+  background: #FFFFFF;
+  border-left: 1px solid #E8D8C8;
+  display: flex;
+  flex-direction: column;
+  transform: translateX(100%);
+  transition: transform 0.25s ease;
+  z-index: 5;
+  overflow: hidden;
+}
+
+.trayOpen {
+  transform: translateX(0);
+}
+
+.closeButton {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  width: 28px;
+  height: 28px;
+  border: none;
+  background: none;
+  font-size: 18px;
+  color: #8A7060;
+  cursor: pointer;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 6;
+}
+
+.closeButton:hover {
+  background: #F0E4D8;
+  color: #2C1810;
+}
+
+.inner {
+  flex: 1;
+  overflow: hidden;
+  padding-top: 0;
+}

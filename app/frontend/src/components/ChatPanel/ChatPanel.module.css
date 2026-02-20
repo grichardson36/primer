@@ -1,0 +1,128 @@
+.panel {
+  height: 280px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid #E8D8C8;
+  background: #FFFFFF;
+}
+
+.messageList {
+  flex: 1;
+  overflow-y: auto;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.inputRow {
+  display: flex;
+  gap: 6px;
+  padding: 8px 12px;
+  border-top: 1px solid #E8D8C8;
+  align-items: flex-end;
+  flex-shrink: 0;
+}
+
+.textarea {
+  flex: 1;
+  resize: none;
+  border: 1px solid #E8D8C8;
+  border-radius: 6px;
+  padding: 7px 10px;
+  font-size: 13px;
+  font-family: inherit;
+  background: #FAF7F2;
+  color: #2C1810;
+  max-height: 80px;
+  min-height: 36px;
+}
+
+.textarea:focus {
+  outline: none;
+  border-color: #C8A428;
+}
+
+.sendButton {
+  padding: 7px 16px;
+  border-radius: 6px;
+  border: 1px solid #2C1810;
+  background: #2C1810;
+  color: #FAF7F2;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  height: 36px;
+  flex-shrink: 0;
+}
+
+.sendButton:hover:not(:disabled) {
+  opacity: 0.85;
+}
+
+.sendButton:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.voiceButton {
+  padding: 7px 10px;
+  border-radius: 6px;
+  border: 1px solid #E8D8C8;
+  background: #FAF7F2;
+  color: #2C1810;
+  font-size: 16px;
+  cursor: pointer;
+  height: 36px;
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+.voiceButton:hover {
+  background: #F0E4D8;
+}
+
+.voiceButtonActive {
+  background: #FFF3CD;
+  border-color: #C8A428;
+}
+
+/* Message cards */
+.messageCard {
+  max-width: 80%;
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-size: 13px;
+  line-height: 1.5;
+  word-break: break-word;
+}
+
+.messageUser {
+  align-self: flex-end;
+  background: #FFF8EF;
+  border: 1px solid #E8D8C8;
+  color: #2C1810;
+}
+
+.messageLlm {
+  align-self: flex-start;
+  background: #F5EDD8;
+  border: 1px solid #E8D8C8;
+  color: #2C1810;
+}
+
+.messageSystem {
+  align-self: stretch;
+  max-width: 100%;
+  background: #F0E4D8;
+  border: 1px solid #E8D8C8;
+  color: #5A3020;
+  font-style: italic;
+  font-size: 12px;
+  text-align: center;
+}
+
+.messageContent {
+  white-space: pre-wrap;
+}

@@ -1,0 +1,284 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(44, 24, 16, 0.4);
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal {
+  background: #FFFFFF;
+  border: 1px solid #E8D8C8;
+  border-radius: 12px;
+  width: 560px;
+  max-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 8px 32px rgba(44, 24, 16, 0.2);
+}
+
+.modalHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  border-bottom: 1px solid #E8D8C8;
+  flex-shrink: 0;
+}
+
+.modalTitle {
+  font-size: 17px;
+  font-weight: 700;
+  color: #2C1810;
+}
+
+.closeBtn {
+  width: 30px;
+  height: 30px;
+  border: none;
+  background: none;
+  font-size: 20px;
+  color: #8A7060;
+  cursor: pointer;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.closeBtn:hover {
+  background: #F0E4D8;
+  color: #2C1810;
+}
+
+.body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sectionTitle {
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: #8A7060;
+  border-bottom: 1px solid #E8D8C8;
+  padding-bottom: 6px;
+}
+
+.fieldGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #2C1810;
+}
+
+.input {
+  padding: 7px 10px;
+  border: 1px solid #E8D8C8;
+  border-radius: 6px;
+  font-size: 13px;
+  font-family: inherit;
+  background: #FAF7F2;
+  color: #2C1810;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #C8A428;
+}
+
+.select {
+  padding: 7px 10px;
+  border: 1px solid #E8D8C8;
+  border-radius: 6px;
+  font-size: 13px;
+  font-family: inherit;
+  background: #FAF7F2;
+  color: #2C1810;
+  width: 100%;
+  box-sizing: border-box;
+  cursor: pointer;
+}
+
+.testBtn {
+  padding: 6px 14px;
+  border: 1px solid #5A8A5A;
+  border-radius: 6px;
+  background: #EDF7ED;
+  color: #1A5C1A;
+  font-size: 12px;
+  cursor: pointer;
+  align-self: flex-start;
+}
+
+.testBtn:hover { background: #D4EDD4; }
+
+.testResult {
+  font-size: 12px;
+  color: #5A8A5A;
+  font-style: italic;
+}
+
+.testResultError {
+  color: #A02020;
+}
+
+.pathList {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.pathItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 8px;
+  background: #FAF7F2;
+  border: 1px solid #E8D8C8;
+  border-radius: 6px;
+  font-size: 12px;
+  color: #2C1810;
+}
+
+.pathText {
+  font-family: 'Geist Mono', monospace;
+  word-break: break-all;
+  flex: 1;
+}
+
+.removeBtn {
+  border: none;
+  background: none;
+  color: #A02020;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 0 4px;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.removeBtn:hover { opacity: 0.7; }
+
+.addPathRow {
+  display: flex;
+  gap: 6px;
+}
+
+.addPathInput {
+  flex: 1;
+  padding: 6px 10px;
+  border: 1px solid #E8D8C8;
+  border-radius: 6px;
+  font-size: 12px;
+  font-family: 'Geist Mono', monospace;
+  background: #FAF7F2;
+  color: #2C1810;
+}
+
+.addPathInput:focus {
+  outline: none;
+  border-color: #C8A428;
+}
+
+.addBtn {
+  padding: 6px 14px;
+  border: 1px solid #E8D8C8;
+  border-radius: 6px;
+  background: #FAF7F2;
+  color: #2C1810;
+  font-size: 12px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.addBtn:hover { background: #F0E4D8; }
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.chip {
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  background: #F0E4D8;
+  border: 1px solid #E8D8C8;
+  color: #2C1810;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.chipReadOnly {
+  opacity: 0.7;
+}
+
+.chipRemoveBtn {
+  border: none;
+  background: none;
+  color: #A02020;
+  cursor: pointer;
+  font-size: 14px;
+  line-height: 1;
+  padding: 0;
+}
+
+.chipRemoveBtn:hover { opacity: 0.7; }
+
+.footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  padding: 14px 20px;
+  border-top: 1px solid #E8D8C8;
+  flex-shrink: 0;
+}
+
+.cancelBtn {
+  padding: 7px 18px;
+  border: 1px solid #E8D8C8;
+  border-radius: 6px;
+  background: #FAF7F2;
+  color: #2C1810;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.cancelBtn:hover { background: #F0E4D8; }
+
+.saveBtn {
+  padding: 7px 18px;
+  border: 1px solid #2C1810;
+  border-radius: 6px;
+  background: #2C1810;
+  color: #FAF7F2;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.saveBtn:hover { opacity: 0.85; }

@@ -1,0 +1,77 @@
+.card {
+  width: 140px;
+  min-height: 54px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 2px solid #E8D8C8;
+  background: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  cursor: pointer;
+  transition: box-shadow 0.15s;
+  box-sizing: border-box;
+}
+
+.card:hover {
+  box-shadow: 0 2px 8px rgba(44, 24, 16, 0.12);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.statusDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.nodeId {
+  font-size: 12px;
+  font-weight: 700;
+  color: #2C1810;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  flex: 1;
+}
+
+.nodeType {
+  font-size: 10px;
+  color: #8A7060;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Status border colors */
+.fresh {
+  border-color: #5A8A5A;
+}
+
+.stale {
+  border-color: #C8A428;
+}
+
+.invalidated {
+  border-color: #C05C3C;
+}
+
+.contested {
+  border-color: #7B5EA7;
+}
+
+.error {
+  border-color: #A02020;
+}
+
+/* Amber overlay for active proposal */
+.amber {
+  box-shadow: 0 0 0 3px rgba(200, 164, 40, 0.5);
+}

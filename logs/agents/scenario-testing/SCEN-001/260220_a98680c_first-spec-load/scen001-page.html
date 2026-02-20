@@ -1,0 +1,1726 @@
+<!DOCTYPE html><html lang="en"><head>
+    <script type="module">import { injectIntoGlobalHook } from "/@react-refresh";
+injectIntoGlobalHook(window);
+window.$RefreshReg$ = () => {};
+window.$RefreshSig$ = () => (type) => type;</script>
+
+    <script type="module" src="/@vite/client"></script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>primer</title>
+  <style type="text/css" data-vite-dev-id="C:/Users/grant/business-mvp-temp/spec_driven_development/app/frontend/src/App.css">*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  background: #FAF7F2;
+  font-family: 'Geist', system-ui, -apple-system, sans-serif;
+  color: #2C1810;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden;
+}
+
+button {
+  font-family: inherit;
+}
+
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+</style><style type="text/css" data-vite-dev-id="C:/Users/grant/business-mvp-temp/spec_driven_development/app/frontend/src/components/HealthScoreBar/HealthScoreBar.module.css">._container_18axz_1 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+._label_18axz_9 {
+  color: #2C1810;
+}
+
+._score_18axz_13 {
+  font-weight: 700;
+  font-size: 15px;
+}
+
+._green_18axz_18 {
+  color: #5A8A5A;
+}
+
+._yellow_18axz_22 {
+  color: #C8A428;
+}
+
+._red_18axz_26 {
+  color: #A02020;
+}
+</style><style type="text/css" data-vite-dev-id="C:/Users/grant/business-mvp-temp/spec_driven_development/app/frontend/src/components/Toolbar/Toolbar.module.css">._toolbar_hz1xt_1 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+  height: 52px;
+  background: #FFFFFF;
+  border-bottom: 1px solid #E8D8C8;
+  flex-shrink: 0;
+  z-index: 10;
+}
+
+._logo_hz1xt_13 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #2C1810;
+  letter-spacing: -0.5px;
+  user-select: none;
+}
+
+._center_hz1xt_21 {
+  display: flex;
+  align-items: center;
+}
+
+._right_hz1xt_26 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+._button_hz1xt_32 {
+  padding: 6px 14px;
+  border: 1px solid #E8D8C8;
+  border-radius: 6px;
+  background: #FAF7F2;
+  color: #2C1810;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+._button_hz1xt_32:hover {
+  background: #F0E4D8;
+}
+
+._iconButton_hz1xt_48 {
+  padding: 6px 10px;
+  border: 1px solid #E8D8C8;
+  border-radius: 6px;
+  background: #FAF7F2;
+  color: #2C1810;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.15s;
+  line-height: 1;
+}
+
+._iconButton_hz1xt_48:hover {
+  background: #F0E4D8;
+}
+</style><style type="text/css" data-vite-dev-id="C:/Users/grant/business-mvp-temp/spec_driven_development/app/frontend/node_modules/@xyflow/react/dist/style.css">/* this gets exported as style.css and can be used for the default theming */
+/* these are the necessary styles for React/Svelte Flow, they get used by base.css and style.css */
+.react-flow {
+  direction: ltr;
+
+  --xy-edge-stroke-default: #b1b1b7;
+  --xy-edge-stroke-width-default: 1;
+  --xy-edge-stroke-selected-default: #555;
+
+  --xy-connectionline-stroke-default: #b1b1b7;
+  --xy-connectionline-stroke-width-default: 1;
+
+  --xy-attribution-background-color-default: rgba(255, 255, 255, 0.5);
+
+  --xy-minimap-background-color-default: #fff;
+  --xy-minimap-mask-background-color-default: rgba(240, 240, 240, 0.6);
+  --xy-minimap-mask-stroke-color-default: transparent;
+  --xy-minimap-mask-stroke-width-default: 1;
+  --xy-minimap-node-background-color-default: #e2e2e2;
+  --xy-minimap-node-stroke-color-default: transparent;
+  --xy-minimap-node-stroke-width-default: 2;
+
+  --xy-background-color-default: transparent;
+  --xy-background-pattern-dots-color-default: #91919a;
+  --xy-background-pattern-lines-color-default: #eee;
+  --xy-background-pattern-cross-color-default: #e2e2e2;
+  background-color: var(--xy-background-color, var(--xy-background-color-default));
+  --xy-node-color-default: inherit;
+  --xy-node-border-default: 1px solid #1a192b;
+  --xy-node-background-color-default: #fff;
+  --xy-node-group-background-color-default: rgba(240, 240, 240, 0.25);
+  --xy-node-boxshadow-hover-default: 0 1px 4px 1px rgba(0, 0, 0, 0.08);
+  --xy-node-boxshadow-selected-default: 0 0 0 0.5px #1a192b;
+  --xy-node-border-radius-default: 3px;
+
+  --xy-handle-background-color-default: #1a192b;
+  --xy-handle-border-color-default: #fff;
+
+  --xy-selection-background-color-default: rgba(0, 89, 220, 0.08);
+  --xy-selection-border-default: 1px dotted rgba(0, 89, 220, 0.8);
+
+  --xy-controls-button-background-color-default: #fefefe;
+  --xy-controls-button-background-color-hover-default: #f4f4f4;
+  --xy-controls-button-color-default: inherit;
+  --xy-controls-button-color-hover-default: inherit;
+  --xy-controls-button-border-color-default: #eee;
+  --xy-controls-box-shadow-default: 0 0 2px 1px rgba(0, 0, 0, 0.08);
+
+  --xy-edge-label-background-color-default: #ffffff;
+  --xy-edge-label-color-default: inherit;
+  --xy-resize-background-color-default: #3367d9;
+}
+.react-flow.dark {
+  --xy-edge-stroke-default: #3e3e3e;
+  --xy-edge-stroke-width-default: 1;
+  --xy-edge-stroke-selected-default: #727272;
+
+  --xy-connectionline-stroke-default: #b1b1b7;
+  --xy-connectionline-stroke-width-default: 1;
+
+  --xy-attribution-background-color-default: rgba(150, 150, 150, 0.25);
+
+  --xy-minimap-background-color-default: #141414;
+  --xy-minimap-mask-background-color-default: rgba(60, 60, 60, 0.6);
+  --xy-minimap-mask-stroke-color-default: transparent;
+  --xy-minimap-mask-stroke-width-default: 1;
+  --xy-minimap-node-background-color-default: #2b2b2b;
+  --xy-minimap-node-stroke-color-default: transparent;
+  --xy-minimap-node-stroke-width-default: 2;
+
+  --xy-background-color-default: #141414;
+  --xy-background-pattern-dots-color-default: #777;
+  --xy-background-pattern-lines-color-default: #777;
+  --xy-background-pattern-cross-color-default: #777;
+  --xy-node-color-default: #f8f8f8;
+  --xy-node-border-default: 1px solid #3c3c3c;
+  --xy-node-background-color-default: #1e1e1e;
+  --xy-node-group-background-color-default: rgba(240, 240, 240, 0.25);
+  --xy-node-boxshadow-hover-default: 0 1px 4px 1px rgba(255, 255, 255, 0.08);
+  --xy-node-boxshadow-selected-default: 0 0 0 0.5px #999;
+
+  --xy-handle-background-color-default: #bebebe;
+  --xy-handle-border-color-default: #1e1e1e;
+
+  --xy-selection-background-color-default: rgba(200, 200, 220, 0.08);
+  --xy-selection-border-default: 1px dotted rgba(200, 200, 220, 0.8);
+
+  --xy-controls-button-background-color-default: #2b2b2b;
+  --xy-controls-button-background-color-hover-default: #3e3e3e;
+  --xy-controls-button-color-default: #f8f8f8;
+  --xy-controls-button-color-hover-default: #fff;
+  --xy-controls-button-border-color-default: #5b5b5b;
+  --xy-controls-box-shadow-default: 0 0 2px 1px rgba(0, 0, 0, 0.08);
+
+  --xy-edge-label-background-color-default: #141414;
+  --xy-edge-label-color-default: #f8f8f8;
+}
+.react-flow__background {
+  background-color: var(--xy-background-color-props, var(--xy-background-color, var(--xy-background-color-default)));
+  pointer-events: none;
+  z-index: -1;
+}
+.react-flow__container {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+}
+.react-flow__pane {
+  z-index: 1;
+}
+.react-flow__pane.draggable {
+    cursor: grab;
+  }
+.react-flow__pane.dragging {
+    cursor: grabbing;
+  }
+.react-flow__pane.selection {
+    cursor: pointer;
+  }
+.react-flow__viewport {
+  transform-origin: 0 0;
+  z-index: 2;
+  pointer-events: none;
+}
+.react-flow__renderer {
+  z-index: 4;
+}
+.react-flow__selection {
+  z-index: 6;
+}
+.react-flow__nodesselection-rect:focus,
+.react-flow__nodesselection-rect:focus-visible {
+  outline: none;
+}
+.react-flow__edge-path {
+  stroke: var(--xy-edge-stroke, var(--xy-edge-stroke-default));
+  stroke-width: var(--xy-edge-stroke-width, var(--xy-edge-stroke-width-default));
+  fill: none;
+}
+.react-flow__connection-path {
+  stroke: var(--xy-connectionline-stroke, var(--xy-connectionline-stroke-default));
+  stroke-width: var(--xy-connectionline-stroke-width, var(--xy-connectionline-stroke-width-default));
+  fill: none;
+}
+.react-flow .react-flow__edges {
+  position: absolute;
+}
+.react-flow .react-flow__edges svg {
+    overflow: visible;
+    position: absolute;
+    pointer-events: none;
+  }
+.react-flow__edge {
+  pointer-events: visibleStroke;
+}
+.react-flow__edge.selectable {
+    cursor: pointer;
+  }
+.react-flow__edge.animated path {
+    stroke-dasharray: 5;
+    animation: dashdraw 0.5s linear infinite;
+  }
+.react-flow__edge.animated path.react-flow__edge-interaction {
+    stroke-dasharray: none;
+    animation: none;
+  }
+.react-flow__edge.inactive {
+    pointer-events: none;
+  }
+.react-flow__edge.selected,
+  .react-flow__edge:focus,
+  .react-flow__edge:focus-visible {
+    outline: none;
+  }
+.react-flow__edge.selected .react-flow__edge-path,
+  .react-flow__edge.selectable:focus .react-flow__edge-path,
+  .react-flow__edge.selectable:focus-visible .react-flow__edge-path {
+    stroke: var(--xy-edge-stroke-selected, var(--xy-edge-stroke-selected-default));
+  }
+.react-flow__edge-textwrapper {
+    pointer-events: all;
+  }
+.react-flow__edge .react-flow__edge-text {
+    pointer-events: none;
+    -webkit-user-select: none;
+       -moz-user-select: none;
+            user-select: none;
+  }
+/* Arrowhead marker styles - use CSS custom properties as default */
+.react-flow__arrowhead polyline {
+  stroke: var(--xy-edge-stroke, var(--xy-edge-stroke-default));
+}
+.react-flow__arrowhead polyline.arrowclosed {
+  fill: var(--xy-edge-stroke, var(--xy-edge-stroke-default));
+}
+.react-flow__connection {
+  pointer-events: none;
+}
+.react-flow__connection .animated {
+    stroke-dasharray: 5;
+    animation: dashdraw 0.5s linear infinite;
+  }
+svg.react-flow__connectionline {
+  z-index: 1001;
+  overflow: visible;
+  position: absolute;
+}
+.react-flow__nodes {
+  pointer-events: none;
+  transform-origin: 0 0;
+}
+.react-flow__node {
+  position: absolute;
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none;
+  pointer-events: all;
+  transform-origin: 0 0;
+  box-sizing: border-box;
+  cursor: default;
+}
+.react-flow__node.selectable {
+    cursor: pointer;
+  }
+.react-flow__node.draggable {
+    cursor: grab;
+    pointer-events: all;
+  }
+.react-flow__node.draggable.dragging {
+      cursor: grabbing;
+    }
+.react-flow__nodesselection {
+  z-index: 3;
+  transform-origin: left top;
+  pointer-events: none;
+}
+.react-flow__nodesselection-rect {
+    position: absolute;
+    pointer-events: all;
+    cursor: grab;
+  }
+.react-flow__handle {
+  position: absolute;
+  pointer-events: none;
+  min-width: 5px;
+  min-height: 5px;
+  width: 6px;
+  height: 6px;
+  background-color: var(--xy-handle-background-color, var(--xy-handle-background-color-default));
+  border: 1px solid var(--xy-handle-border-color, var(--xy-handle-border-color-default));
+  border-radius: 100%;
+}
+.react-flow__handle.connectingfrom {
+    pointer-events: all;
+  }
+.react-flow__handle.connectionindicator {
+    pointer-events: all;
+    cursor: crosshair;
+  }
+.react-flow__handle-bottom {
+    top: auto;
+    left: 50%;
+    bottom: 0;
+    transform: translate(-50%, 50%);
+  }
+.react-flow__handle-top {
+    top: 0;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+.react-flow__handle-left {
+    top: 50%;
+    left: 0;
+    transform: translate(-50%, -50%);
+  }
+.react-flow__handle-right {
+    top: 50%;
+    right: 0;
+    transform: translate(50%, -50%);
+  }
+.react-flow__edgeupdater {
+  cursor: move;
+  pointer-events: all;
+}
+.react-flow__pane.selection .react-flow__panel {
+  pointer-events: none;
+}
+.react-flow__panel {
+  position: absolute;
+  z-index: 5;
+  margin: 15px;
+}
+.react-flow__panel.top {
+    top: 0;
+  }
+.react-flow__panel.bottom {
+    bottom: 0;
+  }
+.react-flow__panel.top.center, .react-flow__panel.bottom.center {
+      left: 50%;
+      transform: translateX(-15px) translateX(-50%);
+    }
+.react-flow__panel.left {
+    left: 0;
+  }
+.react-flow__panel.right {
+    right: 0;
+  }
+.react-flow__panel.left.center, .react-flow__panel.right.center {
+      top: 50%;
+      transform: translateY(-15px) translateY(-50%);
+    }
+.react-flow__attribution {
+  font-size: 10px;
+  background: var(--xy-attribution-background-color, var(--xy-attribution-background-color-default));
+  padding: 2px 3px;
+  margin: 0;
+}
+.react-flow__attribution a {
+    text-decoration: none;
+    color: #999;
+  }
+@keyframes dashdraw {
+  from {
+    stroke-dashoffset: 10;
+  }
+}
+.react-flow__edgelabel-renderer {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none;
+  left: 0;
+  top: 0;
+}
+.react-flow__viewport-portal {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  left: 0;
+  top: 0;
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none;
+}
+.react-flow__minimap {
+  background: var(
+    --xy-minimap-background-color-props,
+    var(--xy-minimap-background-color, var(--xy-minimap-background-color-default))
+  );
+}
+.react-flow__minimap-svg {
+    display: block;
+  }
+.react-flow__minimap-mask {
+    fill: var(
+      --xy-minimap-mask-background-color-props,
+      var(--xy-minimap-mask-background-color, var(--xy-minimap-mask-background-color-default))
+    );
+    stroke: var(
+      --xy-minimap-mask-stroke-color-props,
+      var(--xy-minimap-mask-stroke-color, var(--xy-minimap-mask-stroke-color-default))
+    );
+    stroke-width: var(
+      --xy-minimap-mask-stroke-width-props,
+      var(--xy-minimap-mask-stroke-width, var(--xy-minimap-mask-stroke-width-default))
+    );
+  }
+.react-flow__minimap-node {
+    fill: var(
+      --xy-minimap-node-background-color-props,
+      var(--xy-minimap-node-background-color, var(--xy-minimap-node-background-color-default))
+    );
+    stroke: var(
+      --xy-minimap-node-stroke-color-props,
+      var(--xy-minimap-node-stroke-color, var(--xy-minimap-node-stroke-color-default))
+    );
+    stroke-width: var(
+      --xy-minimap-node-stroke-width-props,
+      var(--xy-minimap-node-stroke-width, var(--xy-minimap-node-stroke-width-default))
+    );
+  }
+.react-flow__background-pattern.dots {
+    fill: var(
+      --xy-background-pattern-color-props,
+      var(--xy-background-pattern-color, var(--xy-background-pattern-dots-color-default))
+    );
+  }
+.react-flow__background-pattern.lines {
+    stroke: var(
+      --xy-background-pattern-color-props,
+      var(--xy-background-pattern-color, var(--xy-background-pattern-lines-color-default))
+    );
+  }
+.react-flow__background-pattern.cross {
+    stroke: var(
+      --xy-background-pattern-color-props,
+      var(--xy-background-pattern-color, var(--xy-background-pattern-cross-color-default))
+    );
+  }
+.react-flow__controls {
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--xy-controls-box-shadow, var(--xy-controls-box-shadow-default));
+}
+.react-flow__controls.horizontal {
+    flex-direction: row;
+  }
+.react-flow__controls-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 26px;
+    width: 26px;
+    padding: 4px;
+    border: none;
+    background: var(--xy-controls-button-background-color, var(--xy-controls-button-background-color-default));
+    border-bottom: 1px solid
+      var(
+        --xy-controls-button-border-color-props,
+        var(--xy-controls-button-border-color, var(--xy-controls-button-border-color-default))
+      );
+    color: var(
+      --xy-controls-button-color-props,
+      var(--xy-controls-button-color, var(--xy-controls-button-color-default))
+    );
+    cursor: pointer;
+    -webkit-user-select: none;
+       -moz-user-select: none;
+            user-select: none;
+  }
+.react-flow__controls-button svg {
+      width: 100%;
+      max-width: 12px;
+      max-height: 12px;
+      fill: currentColor;
+    }
+.react-flow__edge.updating .react-flow__edge-path {
+      stroke: #777;
+    }
+.react-flow__edge-text {
+    font-size: 10px;
+  }
+.react-flow__node.selectable:focus,
+  .react-flow__node.selectable:focus-visible {
+    outline: none;
+  }
+.react-flow__node-input,
+.react-flow__node-default,
+.react-flow__node-output,
+.react-flow__node-group {
+  padding: 10px;
+  border-radius: var(--xy-node-border-radius, var(--xy-node-border-radius-default));
+  width: 150px;
+  font-size: 12px;
+  color: var(--xy-node-color, var(--xy-node-color-default));
+  text-align: center;
+  border: var(--xy-node-border, var(--xy-node-border-default));
+  background-color: var(--xy-node-background-color, var(--xy-node-background-color-default));
+}
+.react-flow__node-input.selectable:hover, .react-flow__node-default.selectable:hover, .react-flow__node-output.selectable:hover, .react-flow__node-group.selectable:hover {
+      box-shadow: var(--xy-node-boxshadow-hover, var(--xy-node-boxshadow-hover-default));
+    }
+.react-flow__node-input.selectable.selected,
+    .react-flow__node-input.selectable:focus,
+    .react-flow__node-input.selectable:focus-visible,
+    .react-flow__node-default.selectable.selected,
+    .react-flow__node-default.selectable:focus,
+    .react-flow__node-default.selectable:focus-visible,
+    .react-flow__node-output.selectable.selected,
+    .react-flow__node-output.selectable:focus,
+    .react-flow__node-output.selectable:focus-visible,
+    .react-flow__node-group.selectable.selected,
+    .react-flow__node-group.selectable:focus,
+    .react-flow__node-group.selectable:focus-visible {
+      box-shadow: var(--xy-node-boxshadow-selected, var(--xy-node-boxshadow-selected-default));
+    }
+.react-flow__node-group {
+  background-color: var(--xy-node-group-background-color, var(--xy-node-group-background-color-default));
+}
+.react-flow__nodesselection-rect,
+.react-flow__selection {
+  background: var(--xy-selection-background-color, var(--xy-selection-background-color-default));
+  border: var(--xy-selection-border, var(--xy-selection-border-default));
+}
+.react-flow__nodesselection-rect:focus,
+  .react-flow__nodesselection-rect:focus-visible,
+  .react-flow__selection:focus,
+  .react-flow__selection:focus-visible {
+    outline: none;
+  }
+.react-flow__controls-button:hover {
+      background: var(
+        --xy-controls-button-background-color-hover-props,
+        var(--xy-controls-button-background-color-hover, var(--xy-controls-button-background-color-hover-default))
+      );
+      color: var(
+        --xy-controls-button-color-hover-props,
+        var(--xy-controls-button-color-hover, var(--xy-controls-button-color-hover-default))
+      );
+    }
+.react-flow__controls-button:disabled {
+      pointer-events: none;
+    }
+.react-flow__controls-button:disabled svg {
+        fill-opacity: 0.4;
+      }
+.react-flow__controls-button:last-child {
+    border-bottom: none;
+  }
+.react-flow__controls.horizontal .react-flow__controls-button {
+    border-bottom: none;
+    border-right: 1px solid
+      var(
+        --xy-controls-button-border-color-props,
+        var(--xy-controls-button-border-color, var(--xy-controls-button-border-color-default))
+      );
+  }
+.react-flow__controls.horizontal .react-flow__controls-button:last-child {
+    border-right: none;
+  }
+.react-flow__resize-control {
+  position: absolute;
+}
+.react-flow__resize-control.left,
+.react-flow__resize-control.right {
+  cursor: ew-resize;
+}
+.react-flow__resize-control.top,
+.react-flow__resize-control.bottom {
+  cursor: ns-resize;
+}
+.react-flow__resize-control.top.left,
+.react-flow__resize-control.bottom.right {
+  cursor: nwse-resize;
+}
+.react-flow__resize-control.bottom.left,
+.react-flow__resize-control.top.right {
+  cursor: nesw-resize;
+}
+/* handle styles */
+.react-flow__resize-control.handle {
+  width: 5px;
+  height: 5px;
+  border: 1px solid #fff;
+  border-radius: 1px;
+  background-color: var(--xy-resize-background-color, var(--xy-resize-background-color-default));
+  translate: -50% -50%;
+}
+.react-flow__resize-control.handle.left {
+  left: 0;
+  top: 50%;
+}
+.react-flow__resize-control.handle.right {
+  left: 100%;
+  top: 50%;
+}
+.react-flow__resize-control.handle.top {
+  left: 50%;
+  top: 0;
+}
+.react-flow__resize-control.handle.bottom {
+  left: 50%;
+  top: 100%;
+}
+.react-flow__resize-control.handle.top.left {
+  left: 0;
+}
+.react-flow__resize-control.handle.bottom.left {
+  left: 0;
+}
+.react-flow__resize-control.handle.top.right {
+  left: 100%;
+}
+.react-flow__resize-control.handle.bottom.right {
+  left: 100%;
+}
+/* line styles */
+.react-flow__resize-control.line {
+  border-color: var(--xy-resize-background-color, var(--xy-resize-background-color-default));
+  border-width: 0;
+  border-style: solid;
+}
+.react-flow__resize-control.line.left,
+.react-flow__resize-control.line.right {
+  width: 1px;
+  transform: translate(-50%, 0);
+  top: 0;
+  height: 100%;
+}
+.react-flow__resize-control.line.left {
+  left: 0;
+  border-left-width: 1px;
+}
+.react-flow__resize-control.line.right {
+  left: 100%;
+  border-right-width: 1px;
+}
+.react-flow__resize-control.line.top,
+.react-flow__resize-control.line.bottom {
+  height: 1px;
+  transform: translate(0, -50%);
+  left: 0;
+  width: 100%;
+}
+.react-flow__resize-control.line.top {
+  top: 0;
+  border-top-width: 1px;
+}
+.react-flow__resize-control.line.bottom {
+  border-bottom-width: 1px;
+  top: 100%;
+}
+.react-flow__edge-textbg {
+  fill: var(--xy-edge-label-background-color, var(--xy-edge-label-background-color-default));
+}
+.react-flow__edge-text {
+  fill: var(--xy-edge-label-color, var(--xy-edge-label-color-default));
+}
+</style><style type="text/css" data-vite-dev-id="C:/Users/grant/business-mvp-temp/spec_driven_development/app/frontend/src/components/NodeCard/NodeCard.module.css">._card_fspj8_1 {
+  width: 140px;
+  min-height: 54px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 2px solid #E8D8C8;
+  background: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  cursor: pointer;
+  transition: box-shadow 0.15s;
+  box-sizing: border-box;
+}
+
+._card_fspj8_1:hover {
+  box-shadow: 0 2px 8px rgba(44, 24, 16, 0.12);
+}
+
+._header_fspj8_20 {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+._statusDot_fspj8_26 {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+._nodeId_fspj8_33 {
+  font-size: 12px;
+  font-weight: 700;
+  color: #2C1810;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  flex: 1;
+}
+
+._nodeType_fspj8_43 {
+  font-size: 10px;
+  color: #8A7060;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Status border colors */
+._fresh_fspj8_54 {
+  border-color: #5A8A5A;
+}
+
+._stale_fspj8_58 {
+  border-color: #C8A428;
+}
+
+._invalidated_fspj8_62 {
+  border-color: #C05C3C;
+}
+
+._contested_fspj8_66 {
+  border-color: #7B5EA7;
+}
+
+._error_fspj8_70 {
+  border-color: #A02020;
+}
+
+/* Amber overlay for active proposal */
+._amber_fspj8_75 {
+  box-shadow: 0 0 0 3px rgba(200, 164, 40, 0.5);
+}
+</style><style type="text/css" data-vite-dev-id="C:/Users/grant/business-mvp-temp/spec_driven_development/app/frontend/src/components/GraphCanvas/GraphCanvas.module.css">._wrapper_1j2rx_1 {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+  background: #FAF7F2;
+}
+
+._emptyState_1j2rx_8 {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: #8A7060;
+  font-size: 14px;
+  pointer-events: none;
+  user-select: none;
+}
+
+._emptyState_1j2rx_8 h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0 0 8px;
+  color: #5A4030;
+}
+</style><style type="text/css" data-vite-dev-id="C:/Users/grant/business-mvp-temp/spec_driven_development/app/frontend/src/components/NodeDetail/NodeDetail.module.css">._container_yhk60_1 {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+}
+
+._header_yhk60_8 {
+  padding: 12px 16px 0;
+  border-bottom: 1px solid #E8D8C8;
+  flex-shrink: 0;
+}
+
+._titleRow_yhk60_14 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+._nodeId_yhk60_21 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #2C1810;
+}
+
+._copyButton_yhk60_27 {
+  padding: 4px 10px;
+  border: 1px solid #E8D8C8;
+  border-radius: 5px;
+  background: #FAF7F2;
+  color: #2C1810;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+._copyButton_yhk60_27:hover {
+  background: #F0E4D8;
+}
+
+._tabs_yhk60_42 {
+  display: flex;
+  gap: 0;
+}
+
+._tab_yhk60_42 {
+  padding: 6px 14px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #8A7060;
+  border: none;
+  background: none;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  transition: color 0.15s, border-color 0.15s;
+}
+
+._tab_yhk60_42:hover {
+  color: #2C1810;
+}
+
+._tabActive_yhk60_63 {
+  color: #2C1810;
+  border-bottom-color: #C8A428;
+}
+
+._content_yhk60_68 {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px;
+}
+
+._markdownPre_yhk60_74 {
+  font-family: 'Geist Mono', 'Fira Code', monospace;
+  font-size: 12px;
+  line-height: 1.6;
+  color: #2C1810;
+  white-space: pre-wrap;
+  word-break: break-word;
+  margin: 0;
+}
+
+._diagramContainer_yhk60_84 {
+  width: 100%;
+  overflow-x: auto;
+}
+
+._diagramError_yhk60_89 {
+  font-size: 12px;
+  color: #A02020;
+  margin-bottom: 8px;
+}
+
+._logEmpty_yhk60_95 {
+  font-size: 13px;
+  color: #8A7060;
+  font-style: italic;
+}
+
+._logItem_yhk60_101 {
+  padding: 8px 0;
+  border-bottom: 1px solid #E8D8C8;
+  font-size: 12px;
+  color: #2C1810;
+}
+
+._warningBanner_yhk60_108 {
+  margin: 0 16px 12px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  background: #FFF3CD;
+  border: 1px solid #C8A428;
+  color: #7A5800;
+  flex-shrink: 0;
+}
+
+._warningBannerInvalidated_yhk60_120 {
+  background: #FDE8DF;
+  border-color: #C05C3C;
+  color: #7A2400;
+}
+
+._warningBannerContested_yhk60_126 {
+  background: #EDE4F8;
+  border-color: #7B5EA7;
+  color: #3D2060;
+}
+
+._warningBannerError_yhk60_132 {
+  background: #FDEAEA;
+  border-color: #A02020;
+  color: #6A0000;
+}
+</style><style type="text/css" data-vite-dev-id="C:/Users/grant/business-mvp-temp/spec_driven_development/app/frontend/src/components/DiffReview/DiffReview.module.css">._container_10txs_1 {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  padding: 16px;
+  gap: 12px;
+  box-sizing: border-box;
+}
+
+._header_10txs_11 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-shrink: 0;
+}
+
+._title_10txs_18 {
+  font-size: 15px;
+  font-weight: 700;
+  color: #2C1810;
+}
+
+._counter_10txs_24 {
+  font-size: 12px;
+  color: #8A7060;
+}
+
+._statusRow_10txs_29 {
+  display: flex;
+  gap: 12px;
+  font-size: 12px;
+  flex-shrink: 0;
+}
+
+._statusItem_10txs_36 {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+._dot_10txs_42 {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+._dotPending_10txs_48 { background: #C8A428; }
+._dotApproved_10txs_49 { background: #5A8A5A; }
+._dotRejected_10txs_50 { background: #A02020; }
+
+._diffCard_10txs_52 {
+  display: flex;
+  gap: 8px;
+  flex: 1;
+  overflow: hidden;
+  min-height: 0;
+}
+
+._diffPanel_10txs_60 {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+._diffLabel_10txs_67 {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 4px;
+  flex-shrink: 0;
+}
+
+._diffLabelBefore_10txs_76 { color: #A02020; }
+._diffLabelAfter_10txs_77 { color: #5A8A5A; }
+
+._diffTextarea_10txs_79 {
+  flex: 1;
+  resize: none;
+  padding: 8px;
+  font-family: 'Geist Mono', monospace;
+  font-size: 11px;
+  line-height: 1.5;
+  border: 1px solid #E8D8C8;
+  border-radius: 6px;
+  width: 100%;
+  box-sizing: border-box;
+  overflow-y: auto;
+}
+
+._diffBefore_10txs_93 {
+  background: #FFF0F0;
+  color: #2C1810;
+}
+
+._diffAfter_10txs_98 {
+  background: #F0FFF0;
+  color: #2C1810;
+}
+
+._targetNode_10txs_103 {
+  font-size: 12px;
+  color: #5A4030;
+  flex-shrink: 0;
+}
+
+._targetNode_10txs_103 strong {
+  color: #2C1810;
+}
+
+._buttons_10txs_113 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+._btn_10txs_120 {
+  padding: 7px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  border: 1px solid #E8D8C8;
+  transition: background 0.15s;
+}
+
+._btnAccept_10txs_130 {
+  background: #EDF7ED;
+  color: #1A5C1A;
+  border-color: #5A8A5A;
+}
+
+._btnAccept_10txs_130:hover { background: #D4EDD4; }
+
+._btnVariant_10txs_138 {
+  background: #FFF3CD;
+  color: #7A5800;
+  border-color: #C8A428;
+}
+
+._btnVariant_10txs_138:hover { background: #FFE89A; }
+
+._btnReject_10txs_146 {
+  background: #FDEAEA;
+  color: #6A0000;
+  border-color: #A02020;
+}
+
+._btnReject_10txs_146:hover { background: #F5C8C8; }
+
+._btnAsk_10txs_154 {
+  background: #FAF7F2;
+  color: #2C1810;
+  border-color: #E8D8C8;
+}
+
+._btnAsk_10txs_154:hover { background: #F0E4D8; }
+
+._customInput_10txs_162 {
+  display: flex;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+._customTextarea_10txs_168 {
+  flex: 1;
+  resize: none;
+  padding: 6px 8px;
+  font-size: 12px;
+  border: 1px solid #E8D8C8;
+  border-radius: 6px;
+  background: #FAF7F2;
+  color: #2C1810;
+  height: 36px;
+  font-family: inherit;
+}
+
+._customTextarea_10txs_168:focus {
+  outline: none;
+  border-color: #C8A428;
+}
+
+._customSendBtn_10txs_186 {
+  padding: 6px 12px;
+  border: 1px solid #E8D8C8;
+  border-radius: 6px;
+  background: #2C1810;
+  color: #FAF7F2;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+._customSendBtn_10txs_186:hover { opacity: 0.85; }
+
+._downstream_10txs_198 {
+  flex-shrink: 0;
+}
+
+._downstreamTitle_10txs_202 {
+  font-size: 11px;
+  font-weight: 600;
+  color: #8A7060;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  margin-bottom: 4px;
+}
+
+._downstreamList_10txs_211 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+._downstreamChip_10txs_217 {
+  padding: 2px 8px;
+  background: #FFF3CD;
+  border: 1px solid #C8A428;
+  border-radius: 12px;
+  font-size: 11px;
+  color: #7A5800;
+}
+
+._validateRow_10txs_226 {
+  flex-shrink: 0;
+}
+
+._validateBtn_10txs_230 {
+  width: 100%;
+  padding: 8px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid #5A8A5A;
+  background: #EDF7ED;
+  color: #1A5C1A;
+  transition: background 0.15s;
+}
+
+._validateBtn_10txs_230:hover:not(:disabled) { background: #D4EDD4; }
+
+._validateBtn_10txs_230:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+._emptyProposal_10txs_250 {
+  font-size: 13px;
+  color: #8A7060;
+  font-style: italic;
+  text-align: center;
+  padding: 24px;
+}
+</style><style type="text/css" data-vite-dev-id="C:/Users/grant/business-mvp-temp/spec_driven_development/app/frontend/src/components/Tray/Tray.module.css">._tray_1x77j_1 {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 360px;
+  height: 100%;
+  background: #FFFFFF;
+  border-left: 1px solid #E8D8C8;
+  display: flex;
+  flex-direction: column;
+  transform: translateX(100%);
+  transition: transform 0.25s ease;
+  z-index: 5;
+  overflow: hidden;
+}
+
+._trayOpen_1x77j_17 {
+  transform: translateX(0);
+}
+
+._closeButton_1x77j_21 {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  width: 28px;
+  height: 28px;
+  border: none;
+  background: none;
+  font-size: 18px;
+  color: #8A7060;
+  cursor: pointer;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 6;
+}
+
+._closeButton_1x77j_21:hover {
+  background: #F0E4D8;
+  color: #2C1810;
+}
+
+._inner_1x77j_44 {
+  flex: 1;
+  overflow: hidden;
+  padding-top: 0;
+}
+</style><style type="text/css" data-vite-dev-id="C:/Users/grant/business-mvp-temp/spec_driven_development/app/frontend/src/components/ChatPanel/ChatPanel.module.css">._panel_t6f3i_1 {
+  height: 280px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid #E8D8C8;
+  background: #FFFFFF;
+}
+
+._messageList_t6f3i_10 {
+  flex: 1;
+  overflow-y: auto;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+._inputRow_t6f3i_19 {
+  display: flex;
+  gap: 6px;
+  padding: 8px 12px;
+  border-top: 1px solid #E8D8C8;
+  align-items: flex-end;
+  flex-shrink: 0;
+}
+
+._textarea_t6f3i_28 {
+  flex: 1;
+  resize: none;
+  border: 1px solid #E8D8C8;
+  border-radius: 6px;
+  padding: 7px 10px;
+  font-size: 13px;
+  font-family: inherit;
+  background: #FAF7F2;
+  color: #2C1810;
+  max-height: 80px;
+  min-height: 36px;
+}
+
+._textarea_t6f3i_28:focus {
+  outline: none;
+  border-color: #C8A428;
+}
+
+._sendButton_t6f3i_47 {
+  padding: 7px 16px;
+  border-radius: 6px;
+  border: 1px solid #2C1810;
+  background: #2C1810;
+  color: #FAF7F2;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  height: 36px;
+  flex-shrink: 0;
+}
+
+._sendButton_t6f3i_47:hover:not(:disabled) {
+  opacity: 0.85;
+}
+
+._sendButton_t6f3i_47:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+._voiceButton_t6f3i_69 {
+  padding: 7px 10px;
+  border-radius: 6px;
+  border: 1px solid #E8D8C8;
+  background: #FAF7F2;
+  color: #2C1810;
+  font-size: 16px;
+  cursor: pointer;
+  height: 36px;
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+._voiceButton_t6f3i_69:hover {
+  background: #F0E4D8;
+}
+
+._voiceButtonActive_t6f3i_86 {
+  background: #FFF3CD;
+  border-color: #C8A428;
+}
+
+/* Message cards */
+._messageCard_t6f3i_92 {
+  max-width: 80%;
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-size: 13px;
+  line-height: 1.5;
+  word-break: break-word;
+}
+
+._messageUser_t6f3i_101 {
+  align-self: flex-end;
+  background: #FFF8EF;
+  border: 1px solid #E8D8C8;
+  color: #2C1810;
+}
+
+._messageLlm_t6f3i_108 {
+  align-self: flex-start;
+  background: #F5EDD8;
+  border: 1px solid #E8D8C8;
+  color: #2C1810;
+}
+
+._messageSystem_t6f3i_115 {
+  align-self: stretch;
+  max-width: 100%;
+  background: #F0E4D8;
+  border: 1px solid #E8D8C8;
+  color: #5A3020;
+  font-style: italic;
+  font-size: 12px;
+  text-align: center;
+}
+
+._messageContent_t6f3i_126 {
+  white-space: pre-wrap;
+}
+</style><style type="text/css" data-vite-dev-id="C:/Users/grant/business-mvp-temp/spec_driven_development/app/frontend/src/components/Settings/Settings.module.css">._overlay_wo3re_1 {
+  position: fixed;
+  inset: 0;
+  background: rgba(44, 24, 16, 0.4);
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+._modal_wo3re_11 {
+  background: #FFFFFF;
+  border: 1px solid #E8D8C8;
+  border-radius: 12px;
+  width: 560px;
+  max-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 8px 32px rgba(44, 24, 16, 0.2);
+}
+
+._modalHeader_wo3re_23 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  border-bottom: 1px solid #E8D8C8;
+  flex-shrink: 0;
+}
+
+._modalTitle_wo3re_32 {
+  font-size: 17px;
+  font-weight: 700;
+  color: #2C1810;
+}
+
+._closeBtn_wo3re_38 {
+  width: 30px;
+  height: 30px;
+  border: none;
+  background: none;
+  font-size: 20px;
+  color: #8A7060;
+  cursor: pointer;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+._closeBtn_wo3re_38:hover {
+  background: #F0E4D8;
+  color: #2C1810;
+}
+
+._body_wo3re_57 {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+._section_wo3re_66 {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+._sectionTitle_wo3re_72 {
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: #8A7060;
+  border-bottom: 1px solid #E8D8C8;
+  padding-bottom: 6px;
+}
+
+._fieldGroup_wo3re_82 {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+._label_wo3re_88 {
+  font-size: 12px;
+  font-weight: 600;
+  color: #2C1810;
+}
+
+._input_wo3re_94 {
+  padding: 7px 10px;
+  border: 1px solid #E8D8C8;
+  border-radius: 6px;
+  font-size: 13px;
+  font-family: inherit;
+  background: #FAF7F2;
+  color: #2C1810;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+._input_wo3re_94:focus {
+  outline: none;
+  border-color: #C8A428;
+}
+
+._select_wo3re_111 {
+  padding: 7px 10px;
+  border: 1px solid #E8D8C8;
+  border-radius: 6px;
+  font-size: 13px;
+  font-family: inherit;
+  background: #FAF7F2;
+  color: #2C1810;
+  width: 100%;
+  box-sizing: border-box;
+  cursor: pointer;
+}
+
+._testBtn_wo3re_124 {
+  padding: 6px 14px;
+  border: 1px solid #5A8A5A;
+  border-radius: 6px;
+  background: #EDF7ED;
+  color: #1A5C1A;
+  font-size: 12px;
+  cursor: pointer;
+  align-self: flex-start;
+}
+
+._testBtn_wo3re_124:hover { background: #D4EDD4; }
+
+._testResult_wo3re_137 {
+  font-size: 12px;
+  color: #5A8A5A;
+  font-style: italic;
+}
+
+._testResultError_wo3re_143 {
+  color: #A02020;
+}
+
+._pathList_wo3re_147 {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+._pathItem_wo3re_153 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 8px;
+  background: #FAF7F2;
+  border: 1px solid #E8D8C8;
+  border-radius: 6px;
+  font-size: 12px;
+  color: #2C1810;
+}
+
+._pathText_wo3re_165 {
+  font-family: 'Geist Mono', monospace;
+  word-break: break-all;
+  flex: 1;
+}
+
+._removeBtn_wo3re_171 {
+  border: none;
+  background: none;
+  color: #A02020;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 0 4px;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+._removeBtn_wo3re_171:hover { opacity: 0.7; }
+
+._addPathRow_wo3re_184 {
+  display: flex;
+  gap: 6px;
+}
+
+._addPathInput_wo3re_189 {
+  flex: 1;
+  padding: 6px 10px;
+  border: 1px solid #E8D8C8;
+  border-radius: 6px;
+  font-size: 12px;
+  font-family: 'Geist Mono', monospace;
+  background: #FAF7F2;
+  color: #2C1810;
+}
+
+._addPathInput_wo3re_189:focus {
+  outline: none;
+  border-color: #C8A428;
+}
+
+._addBtn_wo3re_205 {
+  padding: 6px 14px;
+  border: 1px solid #E8D8C8;
+  border-radius: 6px;
+  background: #FAF7F2;
+  color: #2C1810;
+  font-size: 12px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+._addBtn_wo3re_205:hover { background: #F0E4D8; }
+
+._chips_wo3re_218 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+._chip_wo3re_218 {
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  background: #F0E4D8;
+  border: 1px solid #E8D8C8;
+  color: #2C1810;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+._chipReadOnly_wo3re_236 {
+  opacity: 0.7;
+}
+
+._chipRemoveBtn_wo3re_240 {
+  border: none;
+  background: none;
+  color: #A02020;
+  cursor: pointer;
+  font-size: 14px;
+  line-height: 1;
+  padding: 0;
+}
+
+._chipRemoveBtn_wo3re_240:hover { opacity: 0.7; }
+
+._footer_wo3re_252 {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  padding: 14px 20px;
+  border-top: 1px solid #E8D8C8;
+  flex-shrink: 0;
+}
+
+._cancelBtn_wo3re_261 {
+  padding: 7px 18px;
+  border: 1px solid #E8D8C8;
+  border-radius: 6px;
+  background: #FAF7F2;
+  color: #2C1810;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+._cancelBtn_wo3re_261:hover { background: #F0E4D8; }
+
+._saveBtn_wo3re_273 {
+  padding: 7px 18px;
+  border: 1px solid #2C1810;
+  border-radius: 6px;
+  background: #2C1810;
+  color: #FAF7F2;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+._saveBtn_wo3re_273:hover { opacity: 0.85; }
+</style></head>
+  <body>
+    <div id="root"><div class="_toolbar_hz1xt_1"><span class="_logo_hz1xt_13">primer</span><div class="_center_hz1xt_21"><div class="_container_18axz_1"><span class="_label_18axz_9">Health:</span><span class="_score_18axz_13 _red_18axz_26">1%</span></div></div><div class="_right_hz1xt_26"><button class="_iconButton_hz1xt_48" title="Settings" aria-label="Open settings">⚙</button><button class="_button_hz1xt_32">Load</button></div></div><div style="flex: 1 1 0%; display: flex; overflow: hidden; position: relative;"><div class="_wrapper_1j2rx_1"><div data-testid="rf__wrapper" class="react-flow light" role="application" style="width: 100%; height: 100%; overflow: hidden; position: relative; z-index: 0;"><div class="react-flow__renderer" style="position: absolute; width: 100%; height: 100%; top: 0px; left: 0px;"><div class="react-flow__pane draggable" style="position: absolute; width: 100%; height: 100%; top: 0px; left: 0px;"><div class="react-flow__viewport xyflow__viewport react-flow__container" style="transform: translate(116px, 256.44px) scale(0.32809);"><div class="react-flow__edges"><svg style="z-index: 0;"><g class="react-flow__edge react-flow__edge-default nopan selectable" tabindex="0" role="group" aria-roledescription="edge" data-id="897d6e12-3f2c-4563-801b-142661a9cf6a" data-testid="rf__edge-897d6e12-3f2c-4563-801b-142661a9cf6a" aria-label="Edge from 005_ascii_wireframes to 006_component_tree" aria-describedby="react-flow__edge-desc-1"><path d="M2949.999706159133,56.99995264375819 C2949.999706159133,83.99995582862172 2949.999706159133,83.99995582862172 2949.999706159133,110.99995901348525" fill="none" class="react-flow__edge-path" style="stroke: rgb(138, 112, 96); stroke-width: 1;"></path><path d="M2949.999706159133,56.99995264375819 C2949.999706159133,83.99995582862172 2949.999706159133,83.99995582862172 2949.999706159133,110.99995901348525" fill="none" stroke-opacity="0" stroke-width="20" class="react-flow__edge-interaction"></path></g></svg><svg style="z-index: 0;"><g class="react-flow__edge react-flow__edge-default nopan selectable" tabindex="0" role="group" aria-roledescription="edge" data-id="6128d468-e3c1-49db-9b4d-a622b5cf7976" data-testid="rf__edge-6128d468-e3c1-49db-9b4d-a622b5cf7976" aria-label="Edge from 004_data_model to 006_component_tree" aria-describedby="react-flow__edge-desc-1"><path d="M2769.9998921908814,56.99995264375819 C2769.9998921908814,83.99995582862172 2949.999706159133,83.99995582862172 2949.999706159133,110.99995901348525" fill="none" class="react-flow__edge-path" style="stroke: rgb(138, 112, 96); stroke-width: 1;"></path><path d="M2769.9998921908814,56.99995264375819 C2769.9998921908814,83.99995582862172 2949.999706159133,83.99995582862172 2949.999706159133,110.99995901348525" fill="none" stroke-opacity="0" stroke-width="20" class="react-flow__edge-interaction"></path></g></svg><svg style="z-index: 0;"><g class="react-flow__edge react-flow__edge-default nopan selectable" tabindex="0" role="group" aria-roledescription="edge" data-id="9537805b-7223-49dd-9979-51d9f0b36846" data-testid="rf__edge-9537805b-7223-49dd-9979-51d9f0b36846" aria-label="Edge from 002_system_flow to 007_state_machine" aria-describedby="react-flow__edge-desc-1"><path d="M2410.0000782226293,56.99995264375819 C2410.0000782226293,83.99995582862172 2589.9998921908814,83.99995582862172 2589.9998921908814,110.99995901348525" fill="none" class="react-flow__edge-path" style="stroke: rgb(138, 112, 96); stroke-width: 1;"></path><path d="M2410.0000782226293,56.99995264375819 C2410.0000782226293,83.99995582862172 2589.9998921908814,83.99995582862172 2589.9998921908814,110.99995901348525" fill="none" stroke-opacity="0" stroke-width="20" class="react-flow__edge-interaction"></path></g></svg><svg style="z-index: 0;"><g class="react-flow__edge react-flow__edge-default nopan selectable" tabindex="0" role="group" aria-roledescription="edge" data-id="9bdf9a44-6556-4ee5-b29b-557e0c916eac" data-testid="rf__edge-9bdf9a44-6556-4ee5-b29b-557e0c916eac" aria-label="Edge from 003_sequence_diagram to 007_state_machine" aria-describedby="react-flow__edge-desc-1"><path d="M2589.9998921908814,56.99995264375819 C2589.9998921908814,83.99995582862172 2589.9998921908814,83.99995582862172 2589.9998921908814,110.99995901348525" fill="none" class="react-flow__edge-path" style="stroke: rgb(138, 112, 96); stroke-width: 1;"></path><path d="M2589.9998921908814,56.99995264375819 C2589.9998921908814,83.99995582862172 2589.9998921908814,83.99995582862172 2589.9998921908814,110.99995901348525" fill="none" stroke-opacity="0" stroke-width="20" class="react-flow__edge-interaction"></path></g></svg><svg style="z-index: 0;"><g class="react-flow__edge react-flow__edge-default nopan selectable" tabindex="0" role="group" aria-roledescription="edge" data-id="faf69b63-9b6d-42fd-b076-a970615cf3ab" data-testid="rf__edge-faf69b63-9b6d-42fd-b076-a970615cf3ab" aria-label="Edge from 004_data_model to 007_state_machine" aria-describedby="react-flow__edge-desc-1"><path d="M2769.9998921908814,56.99995264375819 C2769.9998921908814,83.99995582862172 2589.9998921908814,83.99995582862172 2589.9998921908814,110.99995901348525" fill="none" class="react-flow__edge-path" style="stroke: rgb(138, 112, 96); stroke-width: 1;"></path><path d="M2769.9998921908814,56.99995264375819 C2769.9998921908814,83.99995582862172 2589.9998921908814,83.99995582862172 2589.9998921908814,110.99995901348525" fill="none" stroke-opacity="0" stroke-width="20" class="react-flow__edge-interaction"></path></g></svg></div><div class="react-flow__edgelabel-renderer"></div><div class="react-flow__nodes" style="position: absolute; width: 100%; height: 100%; top: 0px; left: 0px;"><div class="react-flow__node react-flow__node-specNode nopan selectable draggable" data-id="factory.strongdm.ai" data-testid="rf__node-factory.strongdm.ai" tabindex="0" role="group" aria-roledescription="node" aria-describedby="react-flow__node-desc-1" style="z-index: 0; transform: translate(0px, 0px); pointer-events: all; visibility: visible;"><div data-nodeid="factory.strongdm.ai" data-handlepos="top" data-id="1-factory.strongdm.ai-null-target" class="react-flow__handle react-flow__handle-top nodrag nopan target connectable connectablestart connectableend connectionindicator"></div><div class="_card_fspj8_1 _fresh_fspj8_54"><div class="_header_fspj8_20"><div class="_statusDot_fspj8_26" style="background-color: rgb(90, 138, 90);"></div><span class="_nodeId_fspj8_33">factory.strongdm.ai</span></div><span class="_nodeType_fspj8_43">unknown</span></div><div data-nodeid="factory.strongdm.ai" data-handlepos="bottom" data-id="1-factory.strongdm.ai-null-source" class="react-flow__handle react-flow__handle-bottom nodrag nopan source connectable connectablestart connectableend connectionindicator"></div></div><div class="react-flow__node react-flow__node-specNode nopan selectable draggable" data-id="SCEN-001_first_spec_load" data-testid="rf__node-SCEN-001_first_spec_load" tabindex="0" role="group" aria-roledescription="node" aria-describedby="react-flow__node-desc-1" style="z-index: 0; transform: translate(180px, 0px); pointer-events: all; visibility: visible;"><div data-nodeid="SCEN-001_first_spec_load" data-handlepos="top" data-id="1-SCEN-001_first_spec_load-null-target" class="react-flow__handle react-flow__handle-top nodrag nopan target connectable connectablestart connectableend connectionindicator"></div><div class="_card_fspj8_1 _fresh_fspj8_54"><div class="_header_fspj8_20"><div class="_statusDot_fspj8_26" style="background-color: rgb(90, 138, 90);"></div><span class="_nodeId_fspj8_33">SCEN-001_first_spec_load</span></div><span class="_nodeType_fspj8_43">unknown</span></div><div data-nodeid="SCEN-001_first_spec_load" data-handlepos="bottom" data-id="1-SCEN-001_first_spec_load-null-source" class="react-flow__handle react-flow__handle-bottom nodrag nopan source connectable connectablestart connectableend connectionindicator"></div></div><div class="react-flow__node react-flow__node-specNode nopan selectable draggable" data-id="SCEN-002_change_proposal_accepted" data-testid="rf__node-SCEN-002_change_proposal_accepted" tabindex="0" role="group" aria-roledescription="node" aria-describedby="react-flow__node-desc-1" style="z-index: 0; transform: translate(360px, 0px); pointer-events: all; visibility: visible;"><div data-nodeid="SCEN-002_change_proposal_accepted" data-handlepos="top" data-id="1-SCEN-002_change_proposal_accepted-null-target" class="react-flow__handle react-flow__handle-top nodrag nopan target connectable connectablestart connectableend connectionindicator"></div><div class="_card_fspj8_1 _fresh_fspj8_54"><div class="_header_fspj8_20"><div class="_statusDot_fspj8_26" style="background-color: rgb(90, 138, 90);"></div><span class="_nodeId_fspj8_33">SCEN-002_change_proposal_accepted</span></div><span class="_nodeType_fspj8_43">unknown</span></div><div data-nodeid="SCEN-002_change_proposal_accepted" data-handlepos="bottom" data-id="1-SCEN-002_change_proposal_accepted-null-source" class="react-flow__handle react-flow__handle-bottom nodrag nopan source connectable connectablestart connectableend connectionindicator"></div></div><div class="react-flow__node react-flow__node-specNode nopan selectable draggable" data-id="SCEN-003_external_edit_reconciled" data-testid="rf__node-SCEN-003_external_edit_reconciled" tabindex="0" role="group" aria-roledescription="node" aria-describedby="react-flow__node-desc-1" style="z-index: 0; transform: translate(540px, 0px); pointer-events: all; visibility: visible;"><div data-nodeid="SCEN-003_external_edit_reconciled" data-handlepos="top" data-id="1-SCEN-003_external_edit_reconciled-null-target" class="react-flow__handle react-flow__handle-top nodrag nopan target connectable connectablestart connectableend connectionindicator"></div><div class="_card_fspj8_1 _fresh_fspj8_54"><div class="_header_fspj8_20"><div class="_statusDot_fspj8_26" style="background-color: rgb(90, 138, 90);"></div><span class="_nodeId_fspj8_33">SCEN-003_external_edit_reconciled</span></div><span class="_nodeType_fspj8_43">unknown</span></div><div data-nodeid="SCEN-003_external_edit_reconciled" data-handlepos="bottom" data-id="1-SCEN-003_external_edit_reconciled-null-source" class="react-flow__handle react-flow__handle-bottom nodrag nopan source connectable connectablestart connectableend connectionindicator"></div></div><div class="react-flow__node react-flow__node-specNode nopan selectable draggable" data-id="SCEN-004_api_key_invalid" data-testid="rf__node-SCEN-004_api_key_invalid" tabindex="0" role="group" aria-roledescription="node" aria-describedby="react-flow__node-desc-1" style="z-index: 0; transform: translate(720px, 0px); pointer-events: all; visibility: visible;"><div data-nodeid="SCEN-004_api_key_invalid" data-handlepos="top" data-id="1-SCEN-004_api_key_invalid-null-target" class="react-flow__handle react-flow__handle-top nodrag nopan target connectable connectablestart connectableend connectionindicator"></div><div class="_card_fspj8_1 _fresh_fspj8_54"><div class="_header_fspj8_20"><div class="_statusDot_fspj8_26" style="background-color: rgb(90, 138, 90);"></div><span class="_nodeId_fspj8_33">SCEN-004_api_key_invalid</span></div><span class="_nodeType_fspj8_43">unknown</span></div><div data-nodeid="SCEN-004_api_key_invalid" data-handlepos="bottom" data-id="1-SCEN-004_api_key_invalid-null-source" class="react-flow__handle react-flow__handle-bottom nodrag nopan source connectable connectablestart connectableend connectionindicator"></div></div><div class="react-flow__node react-flow__node-specNode nopan selectable draggable" data-id="SCEN-005_circular_dependency" data-testid="rf__node-SCEN-005_circular_dependency" tabindex="0" role="group" aria-roledescription="node" aria-describedby="react-flow__node-desc-1" style="z-index: 0; transform: translate(900px, 0px); pointer-events: all; visibility: visible;"><div data-nodeid="SCEN-005_circular_dependency" data-handlepos="top" data-id="1-SCEN-005_circular_dependency-null-target" class="react-flow__handle react-flow__handle-top nodrag nopan target connectable connectablestart connectableend connectionindicator"></div><div class="_card_fspj8_1 _fresh_fspj8_54"><div class="_header_fspj8_20"><div class="_statusDot_fspj8_26" style="background-color: rgb(90, 138, 90);"></div><span class="_nodeId_fspj8_33">SCEN-005_circular_dependency</span></div><span class="_nodeType_fspj8_43">unknown</span></div><div data-nodeid="SCEN-005_circular_dependency" data-handlepos="bottom" data-id="1-SCEN-005_circular_dependency-null-source" class="react-flow__handle react-flow__handle-bottom nodrag nopan source connectable connectablestart connectableend connectionindicator"></div></div><div class="react-flow__node react-flow__node-specNode nopan selectable draggable" data-id="SCEN-006_first_run_no_db" data-testid="rf__node-SCEN-006_first_run_no_db" tabindex="0" role="group" aria-roledescription="node" aria-describedby="react-flow__node-desc-1" style="z-index: 0; transform: translate(1080px, 0px); pointer-events: all; visibility: visible;"><div data-nodeid="SCEN-006_first_run_no_db" data-handlepos="top" data-id="1-SCEN-006_first_run_no_db-null-target" class="react-flow__handle react-flow__handle-top nodrag nopan target connectable connectablestart connectableend connectionindicator"></div><div class="_card_fspj8_1 _fresh_fspj8_54"><div class="_header_fspj8_20"><div class="_statusDot_fspj8_26" style="background-color: rgb(90, 138, 90);"></div><span class="_nodeId_fspj8_33">SCEN-006_first_run_no_db</span></div><span class="_nodeType_fspj8_43">unknown</span></div><div data-nodeid="SCEN-006_first_run_no_db" data-handlepos="bottom" data-id="1-SCEN-006_first_run_no_db-null-source" class="react-flow__handle react-flow__handle-bottom nodrag nopan source connectable connectablestart connectableend connectionindicator"></div></div><div class="react-flow__node react-flow__node-specNode nopan selectable draggable" data-id="SCEN-007_all_atomics_rejected" data-testid="rf__node-SCEN-007_all_atomics_rejected" tabindex="0" role="group" aria-roledescription="node" aria-describedby="react-flow__node-desc-1" style="z-index: 0; transform: translate(1260px, 0px); pointer-events: all; visibility: visible;"><div data-nodeid="SCEN-007_all_atomics_rejected" data-handlepos="top" data-id="1-SCEN-007_all_atomics_rejected-null-target" class="react-flow__handle react-flow__handle-top nodrag nopan target connectable connectablestart connectableend connectionindicator"></div><div class="_card_fspj8_1 _fresh_fspj8_54"><div class="_header_fspj8_20"><div class="_statusDot_fspj8_26" style="background-color: rgb(90, 138, 90);"></div><span class="_nodeId_fspj8_33">SCEN-007_all_atomics_rejected</span></div><span class="_nodeType_fspj8_43">unknown</span></div><div data-nodeid="SCEN-007_all_atomics_rejected" data-handlepos="bottom" data-id="1-SCEN-007_all_atomics_rejected-null-source" class="react-flow__handle react-flow__handle-bottom nodrag nopan source connectable connectablestart connectableend connectionindicator"></div></div><div class="react-flow__node react-flow__node-specNode nopan selectable draggable" data-id="core" data-testid="rf__node-core" tabindex="0" role="group" aria-roledescription="node" aria-describedby="react-flow__node-desc-1" style="z-index: 0; transform: translate(1440px, 0px); pointer-events: all; visibility: visible;"><div data-nodeid="core" data-handlepos="top" data-id="1-core-null-target" class="react-flow__handle react-flow__handle-top nodrag nopan target connectable connectablestart connectableend connectionindicator"></div><div class="_card_fspj8_1 _fresh_fspj8_54"><div class="_header_fspj8_20"><div class="_statusDot_fspj8_26" style="background-color: rgb(90, 138, 90);"></div><span class="_nodeId_fspj8_33">core</span></div><span class="_nodeType_fspj8_43">unknown</span></div><div data-nodeid="core" data-handlepos="bottom" data-id="1-core-null-source" class="react-flow__handle react-flow__handle-bottom nodrag nopan source connectable connectablestart connectableend connectionindicator"></div></div><div class="react-flow__node react-flow__node-specNode nopan selectable draggable" data-id="Generalized Strategy for Software Projects v6.1" data-testid="rf__node-Generalized Strategy for Software Projects v6.1" tabindex="0" role="group" aria-roledescription="node" aria-describedby="react-flow__node-desc-1" style="z-index: 0; transform: translate(1620px, 0px); pointer-events: all; visibility: visible;"><div data-nodeid="Generalized Strategy for Software Projects v6.1" data-handlepos="top" data-id="1-Generalized Strategy for Software Projects v6.1-null-target" class="react-flow__handle react-flow__handle-top nodrag nopan target connectable connectablestart connectableend connectionindicator"></div><div class="_card_fspj8_1 _fresh_fspj8_54"><div class="_header_fspj8_20"><div class="_statusDot_fspj8_26" style="background-color: rgb(90, 138, 90);"></div><span class="_nodeId_fspj8_33">Generalized Strategy for Software Projects v6.1</span></div><span class="_nodeType_fspj8_43">unknown</span></div><div data-nodeid="Generalized Strategy for Software Projects v6.1" data-handlepos="bottom" data-id="1-Generalized Strategy for Software Projects v6.1-null-source" class="react-flow__handle react-flow__handle-bottom nodrag nopan source connectable connectablestart connectableend connectionindicator"></div></div><div class="react-flow__node react-flow__node-specNode nopan selectable draggable" data-id="Generalized Strategy for Software Projects v6.1p3" data-testid="rf__node-Generalized Strategy for Software Projects v6.1p3" tabindex="0" role="group" aria-roledescription="node" aria-describedby="react-flow__node-desc-1" style="z-index: 0; transform: translate(1800px, 0px); pointer-events: all; visibility: visible;"><div data-nodeid="Generalized Strategy for Software Projects v6.1p3" data-handlepos="top" data-id="1-Generalized Strategy for Software Projects v6.1p3-null-target" class="react-flow__handle react-flow__handle-top nodrag nopan target connectable connectablestart connectableend connectionindicator"></div><div class="_card_fspj8_1 _fresh_fspj8_54"><div class="_header_fspj8_20"><div class="_statusDot_fspj8_26" style="background-color: rgb(90, 138, 90);"></div><span class="_nodeId_fspj8_33">Generalized Strategy for Software Projects v6.1p3</span></div><span class="_nodeType_fspj8_43">unknown</span></div><div data-nodeid="Generalized Strategy for Software Projects v6.1p3" data-handlepos="bottom" data-id="1-Generalized Strategy for Software Projects v6.1p3-null-source" class="react-flow__handle react-flow__handle-bottom nodrag nopan source connectable connectablestart connectableend connectionindicator"></div></div><div class="react-flow__node react-flow__node-specNode nopan selectable draggable" data-id="ADR_001_initial_stack" data-testid="rf__node-ADR_001_initial_stack" tabindex="0" role="group" aria-roledescription="node" aria-describedby="react-flow__node-desc-1" style="z-index: 0; transform: translate(1980px, 0px); pointer-events: all; visibility: visible;"><div data-nodeid="ADR_001_initial_stack" data-handlepos="top" data-id="1-ADR_001_initial_stack-null-target" class="react-flow__handle react-flow__handle-top nodrag nopan target connectable connectablestart connectableend connectionindicator"></div><div class="_card_fspj8_1 _fresh_fspj8_54"><div class="_header_fspj8_20"><div class="_statusDot_fspj8_26" style="background-color: rgb(90, 138, 90);"></div><span class="_nodeId_fspj8_33">ADR_001_initial_stack</span></div><span class="_nodeType_fspj8_43">unknown</span></div><div data-nodeid="ADR_001_initial_stack" data-handlepos="bottom" data-id="1-ADR_001_initial_stack-null-source" class="react-flow__handle react-flow__handle-bottom nodrag nopan source connectable connectablestart connectableend connectionindicator"></div></div><div class="react-flow__node react-flow__node-specNode nopan selectable draggable" data-id="001_user_journey" data-testid="rf__node-001_user_journey" tabindex="0" role="group" aria-roledescription="node" aria-describedby="react-flow__node-desc-1" style="z-index: 0; transform: translate(2160px, 0px); pointer-events: all; visibility: visible;"><div data-nodeid="001_user_journey" data-handlepos="top" data-id="1-001_user_journey-null-target" class="react-flow__handle react-flow__handle-top nodrag nopan target connectable connectablestart connectableend connectionindicator"></div><div class="_card_fspj8_1 _fresh_fspj8_54"><div class="_header_fspj8_20"><div class="_statusDot_fspj8_26" style="background-color: rgb(90, 138, 90);"></div><span class="_nodeId_fspj8_33">001_user_journey</span></div><span class="_nodeType_fspj8_43">unknown</span></div><div data-nodeid="001_user_journey" data-handlepos="bottom" data-id="1-001_user_journey-null-source" class="react-flow__handle react-flow__handle-bottom nodrag nopan source connectable connectablestart connectableend connectionindicator"></div></div><div class="react-flow__node react-flow__node-specNode nopan selectable draggable" data-id="002_system_flow" data-testid="rf__node-002_system_flow" tabindex="0" role="group" aria-roledescription="node" aria-describedby="react-flow__node-desc-1" style="z-index: 0; transform: translate(2340px, 0px); pointer-events: all; visibility: visible;"><div data-nodeid="002_system_flow" data-handlepos="top" data-id="1-002_system_flow-null-target" class="react-flow__handle react-flow__handle-top nodrag nopan target connectable connectablestart connectableend connectionindicator"></div><div class="_card_fspj8_1 _fresh_fspj8_54"><div class="_header_fspj8_20"><div class="_statusDot_fspj8_26" style="background-color: rgb(90, 138, 90);"></div><span class="_nodeId_fspj8_33">002_system_flow</span></div><span class="_nodeType_fspj8_43">unknown</span></div><div data-nodeid="002_system_flow" data-handlepos="bottom" data-id="1-002_system_flow-null-source" class="react-flow__handle react-flow__handle-bottom nodrag nopan source connectable connectablestart connectableend connectionindicator"></div></div><div class="react-flow__node react-flow__node-specNode nopan selectable draggable" data-id="003_sequence_diagram" data-testid="rf__node-003_sequence_diagram" tabindex="0" role="group" aria-roledescription="node" aria-describedby="react-flow__node-desc-1" style="z-index: 0; transform: translate(2520px, 0px); pointer-events: all; visibility: visible;"><div data-nodeid="003_sequence_diagram" data-handlepos="top" data-id="1-003_sequence_diagram-null-target" class="react-flow__handle react-flow__handle-top nodrag nopan target connectable connectablestart connectableend connectionindicator"></div><div class="_card_fspj8_1 _fresh_fspj8_54"><div class="_header_fspj8_20"><div class="_statusDot_fspj8_26" style="background-color: rgb(90, 138, 90);"></div><span class="_nodeId_fspj8_33">003_sequence_diagram</span></div><span class="_nodeType_fspj8_43">unknown</span></div><div data-nodeid="003_sequence_diagram" data-handlepos="bottom" data-id="1-003_sequence_diagram-null-source" class="react-flow__handle react-flow__handle-bottom nodrag nopan source connectable connectablestart connectableend connectionindicator"></div></div><div class="react-flow__node react-flow__node-specNode nopan selectable draggable" data-id="004_data_model" data-testid="rf__node-004_data_model" tabindex="0" role="group" aria-roledescription="node" aria-describedby="react-flow__node-desc-1" style="z-index: 0; transform: translate(2700px, 0px); pointer-events: all; visibility: visible;"><div data-nodeid="004_data_model" data-handlepos="top" data-id="1-004_data_model-null-target" class="react-flow__handle react-flow__handle-top nodrag nopan target connectable connectablestart connectableend connectionindicator"></div><div class="_card_fspj8_1 _fresh_fspj8_54"><div class="_header_fspj8_20"><div class="_statusDot_fspj8_26" style="background-color: rgb(90, 138, 90);"></div><span class="_nodeId_fspj8_33">004_data_model</span></div><span class="_nodeType_fspj8_43">unknown</span></div><div data-nodeid="004_data_model" data-handlepos="bottom" data-id="1-004_data_model-null-source" class="react-flow__handle react-flow__handle-bottom nodrag nopan source connectable connectablestart connectableend connectionindicator"></div></div><div class="react-flow__node react-flow__node-specNode nopan selectable draggable" data-id="005_ascii_wireframes" data-testid="rf__node-005_ascii_wireframes" tabindex="0" role="group" aria-roledescription="node" aria-describedby="react-flow__node-desc-1" style="z-index: 0; transform: translate(2880px, 0px); pointer-events: all; visibility: visible;"><div data-nodeid="005_ascii_wireframes" data-handlepos="top" data-id="1-005_ascii_wireframes-null-target" class="react-flow__handle react-flow__handle-top nodrag nopan target connectable connectablestart connectableend connectionindicator"></div><div class="_card_fspj8_1 _fresh_fspj8_54"><div class="_header_fspj8_20"><div class="_statusDot_fspj8_26" style="background-color: rgb(90, 138, 90);"></div><span class="_nodeId_fspj8_33">005_ascii_wireframes</span></div><span class="_nodeType_fspj8_43">unknown</span></div><div data-nodeid="005_ascii_wireframes" data-handlepos="bottom" data-id="1-005_ascii_wireframes-null-source" class="react-flow__handle react-flow__handle-bottom nodrag nopan source connectable connectablestart connectableend connectionindicator"></div></div><div class="react-flow__node react-flow__node-specNode nopan selectable draggable" data-id="006_component_tree" data-testid="rf__node-006_component_tree" tabindex="0" role="group" aria-roledescription="node" aria-describedby="react-flow__node-desc-1" style="z-index: 0; transform: translate(2880px, 114px); pointer-events: all; visibility: visible;"><div data-nodeid="006_component_tree" data-handlepos="top" data-id="1-006_component_tree-null-target" class="react-flow__handle react-flow__handle-top nodrag nopan target connectable connectablestart connectableend connectionindicator"></div><div class="_card_fspj8_1 _fresh_fspj8_54"><div class="_header_fspj8_20"><div class="_statusDot_fspj8_26" style="background-color: rgb(90, 138, 90);"></div><span class="_nodeId_fspj8_33">006_component_tree</span></div><span class="_nodeType_fspj8_43">unknown</span></div><div data-nodeid="006_component_tree" data-handlepos="bottom" data-id="1-006_component_tree-null-source" class="react-flow__handle react-flow__handle-bottom nodrag nopan source connectable connectablestart connectableend connectionindicator"></div></div><div class="react-flow__node react-flow__node-specNode nopan selectable draggable" data-id="007_state_machine" data-testid="rf__node-007_state_machine" tabindex="0" role="group" aria-roledescription="node" aria-describedby="react-flow__node-desc-1" style="z-index: 0; transform: translate(2520px, 114px); pointer-events: all; visibility: visible;"><div data-nodeid="007_state_machine" data-handlepos="top" data-id="1-007_state_machine-null-target" class="react-flow__handle react-flow__handle-top nodrag nopan target connectable connectablestart connectableend connectionindicator"></div><div class="_card_fspj8_1 _fresh_fspj8_54"><div class="_header_fspj8_20"><div class="_statusDot_fspj8_26" style="background-color: rgb(90, 138, 90);"></div><span class="_nodeId_fspj8_33">007_state_machine</span></div><span class="_nodeType_fspj8_43">unknown</span></div><div data-nodeid="007_state_machine" data-handlepos="bottom" data-id="1-007_state_machine-null-source" class="react-flow__handle react-flow__handle-bottom nodrag nopan source connectable connectablestart connectableend connectionindicator"></div></div><div class="react-flow__node react-flow__node-specNode nopan selectable draggable" data-id="level1_sketch" data-testid="rf__node-level1_sketch" tabindex="0" role="group" aria-roledescription="node" aria-describedby="react-flow__node-desc-1" style="z-index: 0; transform: translate(3060px, 0px); pointer-events: all; visibility: visible;"><div data-nodeid="level1_sketch" data-handlepos="top" data-id="1-level1_sketch-null-target" class="react-flow__handle react-flow__handle-top nodrag nopan target connectable connectablestart connectableend connectionindicator"></div><div class="_card_fspj8_1 _fresh_fspj8_54"><div class="_header_fspj8_20"><div class="_statusDot_fspj8_26" style="background-color: rgb(90, 138, 90);"></div><span class="_nodeId_fspj8_33">level1_sketch</span></div><span class="_nodeType_fspj8_43">unknown</span></div><div data-nodeid="level1_sketch" data-handlepos="bottom" data-id="1-level1_sketch-null-source" class="react-flow__handle react-flow__handle-bottom nodrag nopan source connectable connectablestart connectableend connectionindicator"></div></div><div class="react-flow__node react-flow__node-specNode nopan selectable draggable" data-id="level2_outline" data-testid="rf__node-level2_outline" tabindex="0" role="group" aria-roledescription="node" aria-describedby="react-flow__node-desc-1" style="z-index: 0; transform: translate(3240px, 0px); pointer-events: all; visibility: visible;"><div data-nodeid="level2_outline" data-handlepos="top" data-id="1-level2_outline-null-target" class="react-flow__handle react-flow__handle-top nodrag nopan target connectable connectablestart connectableend connectionindicator"></div><div class="_card_fspj8_1 _fresh_fspj8_54"><div class="_header_fspj8_20"><div class="_statusDot_fspj8_26" style="background-color: rgb(90, 138, 90);"></div><span class="_nodeId_fspj8_33">level2_outline</span></div><span class="_nodeType_fspj8_43">unknown</span></div><div data-nodeid="level2_outline" data-handlepos="bottom" data-id="1-level2_outline-null-source" class="react-flow__handle react-flow__handle-bottom nodrag nopan source connectable connectablestart connectableend connectionindicator"></div></div><div class="react-flow__node react-flow__node-specNode nopan selectable draggable" data-id="level3_draft" data-testid="rf__node-level3_draft" tabindex="0" role="group" aria-roledescription="node" aria-describedby="react-flow__node-desc-1" style="z-index: 0; transform: translate(3420px, 0px); pointer-events: all; visibility: visible;"><div data-nodeid="level3_draft" data-handlepos="top" data-id="1-level3_draft-null-target" class="react-flow__handle react-flow__handle-top nodrag nopan target connectable connectablestart connectableend connectionindicator"></div><div class="_card_fspj8_1 _fresh_fspj8_54"><div class="_header_fspj8_20"><div class="_statusDot_fspj8_26" style="background-color: rgb(90, 138, 90);"></div><span class="_nodeId_fspj8_33">level3_draft</span></div><span class="_nodeType_fspj8_43">unknown</span></div><div data-nodeid="level3_draft" data-handlepos="bottom" data-id="1-level3_draft-null-source" class="react-flow__handle react-flow__handle-bottom nodrag nopan source connectable connectablestart connectableend connectionindicator"></div></div></div><div class="react-flow__viewport-portal"></div></div></div></div><svg class="react-flow__background" data-testid="rf__background" style="position: absolute; width: 100%; height: 100%; top: 0px; left: 0px; --xy-background-pattern-color-props: #E8D8C8;"><pattern id="pattern-1" x="4.44943820224719" y="0.5303370786516588" width="6.561797752808989" height="6.561797752808989" patternUnits="userSpaceOnUse" patternTransform="translate(-4.280898876404494,-4.280898876404494)"><circle cx="0.16404494382022472" cy="0.16404494382022472" r="0.16404494382022472" class="react-flow__background-pattern dots"></circle></pattern><rect x="0" y="0" width="100%" height="100%" fill="url(#pattern-1)"></rect></svg><div class="react-flow__panel react-flow__controls vertical bottom left" data-testid="rf__controls" aria-label="Control Panel"><button type="button" class="react-flow__controls-button react-flow__controls-zoomin" title="Zoom In" aria-label="Zoom In"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><path d="M32 18.133H18.133V32h-4.266V18.133H0v-4.266h13.867V0h4.266v13.867H32z"></path></svg></button><button type="button" class="react-flow__controls-button react-flow__controls-zoomout" title="Zoom Out" aria-label="Zoom Out"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 5"><path d="M0 0h32v4.2H0z"></path></svg></button><button type="button" class="react-flow__controls-button react-flow__controls-fitview" title="Fit View" aria-label="Fit View"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 30"><path d="M3.692 4.63c0-.53.4-.938.939-.938h5.215V0H4.708C2.13 0 0 2.054 0 4.63v5.216h3.692V4.631zM27.354 0h-5.2v3.692h5.17c.53 0 .984.4.984.939v5.215H32V4.631A4.624 4.624 0 0027.354 0zm.954 24.83c0 .532-.4.94-.939.94h-5.215v3.768h5.215c2.577 0 4.631-2.13 4.631-4.707v-5.139h-3.692v5.139zm-23.677.94c-.531 0-.939-.4-.939-.94v-5.138H0v5.139c0 2.577 2.13 4.707 4.708 4.707h5.138V25.77H4.631z"></path></svg></button><button type="button" class="react-flow__controls-button react-flow__controls-interactive" title="Toggle Interactivity" aria-label="Toggle Interactivity"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 25 32"><path d="M21.333 10.667H19.81V7.619C19.81 3.429 16.38 0 12.19 0c-4.114 1.828-1.37 2.133.305 2.438 1.676.305 4.42 2.59 4.42 5.181v3.048H3.047A3.056 3.056 0 000 13.714v15.238A3.056 3.056 0 003.048 32h18.285a3.056 3.056 0 003.048-3.048V13.714a3.056 3.056 0 00-3.048-3.047zM12.19 24.533a3.056 3.056 0 01-3.047-3.047 3.056 3.056 0 013.047-3.048 3.056 3.056 0 013.048 3.048 3.056 3.056 0 01-3.048 3.047z"></path></svg></button></div><div class="react-flow__panel react-flow__minimap bottom right" data-testid="rf__minimap" style="--xy-minimap-node-stroke-width-props: 2;"><svg width="200" height="150" viewBox="-460.2397260273973 -1622.8493150684928 4480.479452054795 3413.698630136986" class="react-flow__minimap-svg" role="img" aria-labelledby="react-flow__minimap-desc-1"><title id="react-flow__minimap-desc-1">Mini Map</title><path class="react-flow__minimap-mask" d="M-566.9178082191781,-1729.5273972602736h4693.835616438357v3627.0547945205476h-4693.835616438357z
+        M-353.56164383561645,-781.6164383561643h4267.123287671233v1731.2328767123288h-4267.123287671233z" fill-rule="evenodd" pointer-events="none"></path></svg></div><div id="react-flow__node-desc-1" style="display: none;">Press enter or space to select a node. You can then use the arrow keys to move the node around. Press delete to remove it and escape to cancel.</div><div id="react-flow__edge-desc-1" style="display: none;">Press enter or space to select an edge. You can then press delete to remove it or escape to cancel.</div><div id="react-flow__aria-live-1" aria-live="assertive" aria-atomic="true" style="position: absolute; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); clip-path: inset(100%);"></div></div></div><div class="_tray_1x77j_1 "><button class="_closeButton_1x77j_21" aria-label="Close tray">×</button><div class="_inner_1x77j_44"></div></div></div><div class="_panel_t6f3i_1"><div class="_messageList_t6f3i_10"><div class="_messageCard_t6f3i_92 _messageSystem_t6f3i_115"><div class="_messageContent_t6f3i_126">Welcome to primer. Load a spec directory to begin.</div></div></div><div class="_inputRow_t6f3i_19"><textarea class="_textarea_t6f3i_28" placeholder="Ask about a node, request a change..." rows="1" style=""></textarea><button class="_voiceButton_t6f3i_69 " title="Voice input" aria-label="Start voice input" type="button">🎤</button><button class="_sendButton_t6f3i_47" disabled="" type="button">Send</button></div></div></div>
+    <script type="module" src="/src/main.tsx"></script>
+  
+
+</body></html>
