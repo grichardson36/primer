@@ -1,0 +1,13 @@
+// Hello World pipeline — demonstrates basic LLM node execution
+digraph hello {
+    rankdir=LR;
+
+    start [type=start, label="Start"]
+    greet [type=llm, label="Generate Greeting",
+           prompt="Write a warm, one-sentence greeting for someone named {{name}}. Be creative.",
+           model="claude-sonnet-4-6"]
+    end [type=end, label="End"]
+
+    start -> greet;
+    greet -> end;
+}

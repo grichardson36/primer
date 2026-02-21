@@ -1,0 +1,24 @@
+// Code review pipeline with human-in-the-loop approval
+digraph code_review {
+    rankdir=LR;
+
+    start       [type=start]
+    analyze     [type=llm, label="Analyze Code",
+                 prompt="Review this code for bugs, style issues, and improvements:\n\n{{code}}\n\nProvide a structured review.",
+                 model="claude-sonnet-4-6"]
+    human_gate  [type=human, label="Human Review",
+                 message="The LLM has reviewed the code. Do you approve? (yes/no)"]
+    branch1     [type=branch, label="Approved?",
+                 condition="{{last_input}}"]
+    revise      [type=llm, label="Revise Code",
+                 prompt="Based on the review:\n{{analyze_output}}\n\nRevise and improve this code:\n{{code}}",
+                 model="claude-sonnet-4-6"]
+    end         [type=end]
+
+    start    -> analyze;
+    analyze  -> human_gate;
+    human_gate -> branch1;
+    branch1  -> end     [condition="yes", label="Approved"];
+    branch1  -> revise  [condition="no",  label="Revise"];
+    revise   -> end;
+}
